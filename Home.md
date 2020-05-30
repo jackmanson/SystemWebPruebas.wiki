@@ -6,7 +6,7 @@ _Desarrollo de Aplicación Web para proceso de producción_
 #### UNIVERSIDAD PRIVADA DEL NORTE
 
 ##### Desarrollo del Sistema: Versión v1.0.0
-##### Planificación: 15/06/2020
+##### Planificación: 01/08/2020
 ##### Metodología de trabajo: Scrum
 
 ### Objetivo general
